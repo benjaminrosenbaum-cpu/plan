@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>E-Planung ‚Äì Plan √∂ffnen</title>
+<title>E-Planung – Plan öffnen</title>
 <style>
   *{box-sizing:border-box}
   html,body{margin:0;min-height:100%;font:17px/1.5 -apple-system,system-ui,"Segoe UI",sans-serif;color:#e6ebf1;background:#141a22}
@@ -21,21 +21,21 @@
 </style>
 </head>
 <body>
-<!-- Startseite f√ºr Kunden: √∂ffnet eine E-Planung-Kundendatei (.html) direkt in diesem Browser.
-     Die Datei wird nur auf dem Ger√§t gelesen ‚Äì nichts wird hochgeladen, diese Seite enth√§lt keine Daten.
+<!-- Startseite für Kunden: öffnet eine E-Planung-Kundendatei (.html) direkt in diesem Browser.
+     Die Datei wird nur auf dem Gerät gelesen – nichts wird hochgeladen, diese Seite enthält keine Daten.
      Quelle: E-Planung/9_Kunden-Link/index.html -->
 <div class="box" id="box">
   <div class="logo"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M13 2 5 13h6l-1 9 8-11h-6z" fill="#e11d2e"/></svg></div>
-  <h1>Ihren Plan √∂ffnen</h1>
+  <h1>Ihren Plan öffnen</h1>
   <p>Sie haben von Ihrem Elektroplaner eine Plan-Datei bekommen (endet auf <b>.html</b>).</p>
   <ol>
-    <li>Datei aus WhatsApp oder Mail <b>sichern</b>: Datei lange dr√ºcken bzw. Teilen&nbsp;‚Üí <b>‚ÄûIn Dateien sichern‚Äú</b>.</li>
-    <li>Hier auf <b>‚ÄûPlan-Datei w√§hlen‚Äú</b> tippen und die gesicherte Datei ausw√§hlen.</li>
+    <li>Datei aus WhatsApp oder Mail <b>sichern</b>: Datei lange drücken bzw. Teilen&nbsp;→ <b>„In Dateien sichern“</b>.</li>
+    <li>Hier auf <b>„Plan-Datei wählen“</b> tippen und die gesicherte Datei auswählen.</li>
   </ol>
-  <label class="btn" for="f"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h6l2 2h10v10H3z"/></svg>Plan-Datei w√§hlen</label>
+  <label class="btn" for="f"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h6l2 2h10v10H3z"/></svg>Plan-Datei wählen</label>
   <input type="file" id="f" accept=".html,.htm,text/html">
   <div class="err" id="err"></div>
-  <div class="small">Die Datei wird nur auf Ihrem Ger√§t ge√∂ffnet ‚Äì sie wird nicht hochgeladen.</div>
+  <div class="small">Die Datei wird nur auf Ihrem Gerät geöffnet – sie wird nicht hochgeladen.</div>
 </div>
 <script>
 (function(){
@@ -47,8 +47,8 @@
     r.onerror = function(){ fail('Die Datei konnte nicht gelesen werden.'); };
     r.onload = function(){
       var t = String(r.result || '');
-      if (!/window\.EP_GUEST=/.test(t) || !/E-Planung/.test(t)) return fail('Das ist keine Plan-Datei der E-Planung. Bitte die .html-Datei w√§hlen, die Sie vom Planer bekommen haben.');
-      /* Kundendatei an Stelle dieser Seite starten (ihr Programm l√§uft dann ganz normal in diesem Browser) */
+      if (!/window\.EP_GUEST=/.test(t) || !/E-Planung/.test(t)) return fail('Das ist keine Plan-Datei der E-Planung. Bitte die .html-Datei wählen, die Sie vom Planer bekommen haben.');
+      /* Kundendatei an Stelle dieser Seite starten (ihr Programm läuft dann ganz normal in diesem Browser) */
       document.open(); document.write(t); document.close();
     };
     r.readAsText(fl);
